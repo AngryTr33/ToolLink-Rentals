@@ -1,0 +1,6 @@
+.tool-card img {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+  height: 140px;
+}

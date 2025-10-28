@@ -4,3 +4,16 @@
   object-fit: cover;
   height: 140px;
 }
+
+#cart-list li {
+  transition: background-color 0.2s ease;
+}
+
+#cart-list li:hover {
+  background-color: #f8f9fa;
+}
+
+.card-footer {
+  background-color: #f8f9fa;
+  font-size: 1.1rem;
+}

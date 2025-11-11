@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cart – ToolLink Rentals</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-primary mb-4 position-relative py-4">
+        <div class="container-fluid justify-content-center">
+            <a class="navbar-brand position-absolute top-50 start-50 translate-middle fw-bold text-white"
+                href="index.html">
+                ToolLink Rentals
+            </a>
+            <div class="position-absolute top-50 end-0 translate-middle-y me-3 d-flex align-items-center">
+                <span id="welcomeMessage" class="text-white me-3"></span>
+                <a href="cart.html" class="btn btn-outline-light btn-sm me-2">Cart</a>
+                <button id="logoutBtn" class="btn btn-outline-light btn-sm">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card shadow-sm mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h3 class="mb-0">Your Cart</h3>
+                <button id="clearCartBtn" class="btn btn-outline-danger btn-sm">Clear All</button>
+            </div>
+
+            <ul class="list-group list-group-flush" id="cart-list"></ul>
+
+            <div class="card-footer d-flex justify-content-between align-items-center">
+                <strong>Total:</strong>
+                <span id="cart-total">$0/day</span>
+            </div>
+        </div>
+
+        <div class="card shadow-sm p-3 mb-3">
+            <h5>Select Rental Period</h5>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">Start Date</label>
+                    <input type="date" id="startDate" class="form-control" />
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">End Date</label>
+                    <input type="date" id="endDate" class="form-control" />
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between mt-3">
+            <a href="index.html" class="btn btn-outline-secondary btn-lg">Back to Catalog</a>
+            <button id="checkoutBtn" class="btn btn-success btn-lg">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="checkoutModalLabel">Checkout Summary</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul id="summary-list" class="list-group mb-3"></ul>
+                    <p><strong>Rental Duration:</strong> <span id="rentalDays"></span> days</p>
+                    <h5>Total: <span id="finalTotal" class="text-success"></span></h5>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button id="confirmCheckoutBtn" class="btn btn-primary">Confirm Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

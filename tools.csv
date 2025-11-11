@@ -1,13 +1,21 @@
-id,name,type,location,rate,image
-1,Ladder 4ft A-Frame,Job Site Equipment,Granbury,10,https://via.placeholder.com/80
-2,Ladder 6ft A-Frame,Job Site Equipment,Granbury,12,https://via.placeholder.com/80
-3,Ladder 8ft A-Frame,Job Site Equipment,Granbury,14,https://via.placeholder.com/80
-4,Ladder 10ft A-Frame,Job Site Equipment,Granbury,16,https://via.placeholder.com/80
-5,Angle Grinder (Battery),Power Tool,Granbury,18,https://via.placeholder.com/80
-6,Drill (Battery),Power Tool,Granbury,15,https://via.placeholder.com/80
-7,Impact Drill (Battery),Power Tool,Granbury,16,https://via.placeholder.com/80
-8,Work Light (Battery),Lighting Equipment,Granbury,12,https://via.placeholder.com/80
-9,Angle Grinder (Corded),Power Tool,Granbury,14,https://via.placeholder.com/80
-10,Drill (Corded),Power Tool,Granbury,12,https://via.placeholder.com/80
-11,Impact Drill (Corded),Power Tool,Granbury,13,https://via.placeholder.com/80
-12,Work Light (Corded),Lighting Equipment,Granbury,10,https://via.placeholder.com/80
+id,name,type,location,rate,image, owner
+1,Ladder 4ft A-Frame,Job Site Equipment,Granbury,10,https://via.placeholder.com/80,Joe
+2,Ladder 6ft A-Frame,Job Site Equipment,Granbury,12,https://via.placeholder.com/80,Mike
+3,Ladder 8ft A-Frame,Job Site Equipment,Granbury,14,https://via.placeholder.com/80,Dave
+4,Ladder 10ft A-Frame,Job Site Equipment,Granbury,16,https://via.placeholder.com/80,Store
+5,Angle Grinder (Battery),Power Tool,Granbury,18,https://via.placeholder.com/80,Joe
+6,Drill (Battery),Power Tool,Granbury,15,https://via.placeholder.com/80,Mike
+7,Impact Drill (Battery),Power Tool,Granbury,16,https://via.placeholder.com/80,Dave
+8,Work Light (Battery),Lighting Equipment,Granbury,12,https://via.placeholder.com/80,Store
+9,Angle Grinder (Corded),Power Tool,Granbury,14,https://via.placeholder.com/80,Joe
+10,Drill (Corded),Power Tool,Granbury,12,https://via.placeholder.com/80,Mike
+11,Impact Drill (Corded),Power Tool,Granbury,13,https://via.placeholder.com/80,Dave
+12,Work Light (Corded),Lighting Equipment,Granbury,10,https://via.placeholder.com/80,Store
+13,Pipe Threading Machine,Trade Tool,Granbury,28,https://via.placeholder.com/80,Joe
+14,Portable Welding Machine,Trade Tool,Granbury,30,https://via.placeholder.com/80,Mike
+15,Arc Welder 220V,Trade Tool,Granbury,35,https://via.placeholder.com/80,Dave
+16,MIG Welder 120V,Trade Tool,Granbury,33,https://via.placeholder.com/80,Store
+17,Rebar Cutter,Trade Tool,Granbury,22,https://via.placeholder.com/80,Joe
+18,Concrete Mixer,Job Site Equipment,Granbury,40,https://via.placeholder.com/80,Mike
+19,Air Compressor,Power Equipment,Granbury,25,https://via.placeholder.com/80,Dave
+20,Portable Generator,Power Equipment,Granbury,45,https://via.placeholder.com/80,Store
